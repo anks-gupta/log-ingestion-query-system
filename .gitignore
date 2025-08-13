@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Log file persistence
+backend/logs.json
+
+# Build outputs
+dist/
+build/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
